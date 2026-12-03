@@ -20,8 +20,8 @@ Updates later: `cd ~/google-ads-0-to-hero && git pull`
 ## Setup details
 1. Open the folder in Claude Code (`cd ~/google-ads-0-to-hero && claude`).
 2. Claude reads `CLAUDE.md` automatically. Nothing else to install.
-3. Optional: connect Google Ads data (an MCP server or the Google Ads API). Without it, CSV exports work fine;
-   see `data/README.md`.
+3. Optional: connect Google Ads and Google Search Console data (MCP servers or the APIs). Without them, CSV
+   exports work fine; see `data/README.md`. Claude uses Search Console first for keyword research and landing pages.
 
 ## Use it: from 0 to hero
 

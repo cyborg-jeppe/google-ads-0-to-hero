@@ -12,6 +12,8 @@ description: Audit and write Google Ads landing pages for lead gen. Checks messa
      Under 200 → the page builder renders with JavaScript; flag "Google can't read this page".
    - Message match: compare H1 with the ad group keywords and the ad's H2.
    - Run every QA line; PASS/FAIL with evidence. Ask the owner to test booking on mobile if you can't.
+   - Search Console (if available): which queries this page already gets impressions for. Those words belong
+     in the H1/title/first paragraph; queries with high impressions and low CTR show a mismatch to fix.
 4. **Fill the brief** (`templates/landing-page-brief.md`) for each ad group. Missing facts → ask, don't invent.
 5. **Write the page** in the section order of playbook 05.2 (B2B call) or 05.3 (local appointment):
    - H1 = the ad group's intent / ad H2 claim. Subhead one line. CTA above the fold.

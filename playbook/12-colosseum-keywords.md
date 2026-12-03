@@ -13,6 +13,32 @@ they're saturated. These keywords are the arena where the money is fought over, 
 3. **Look at the real results page** for the top 5 seeds: who advertises, what they promise, what their landing
    pages look like. Note the gaps (nobody names numbers, nobody offers a guarantee, nobody says who it's for).
 4. **Existing account:** pull 90 days of search terms. Converting terms beat any planner estimate.
+5. **Google Search Console (always, if the site has it):** the real searches people already use to find this
+   site, with impressions, clicks, CTR and position. This is free, market-specific demand data. See "Search Console
+   mining" below.
+
+### Search Console mining (do this before Keyword Planner)
+Export: Search Console → Performance → Search results → last 16 months (and last 3 months) → **Queries** and
+**Pages** tabs → Export (CSV). Or read it directly if this machine has a Search Console connection.
+
+| What you find in the queries | What to do |
+|---|---|
+| Buying-intent queries with impressions but position 5–30 (page 1 bottom / page 2+) | **Prime Tier A/B candidates.** Real demand the site doesn't win organically. Ads buy the top spot now |
+| Buying-intent queries already at position 1–3 with good CTR | Usually lower priority for ads; test later whether paid adds leads or just takes organic clicks |
+| Queries with many impressions and a very low CTR | The title/snippet doesn't match the intent. Ad copy angle + landing page H1 test |
+| Informational queries ("how to", "what is", "diy", "free") | Not ad keywords. Add to negative lists; good for content/SEO instead |
+| Queries mentioning a city/area/service the owner didn't list | New ad groups / geo ideas. Confirm the business serves it before using |
+| Brand queries + misspellings | Brand campaign keywords + the own-brand negative list |
+
+**Pages tab:** which page Google already ranks for each query = the page Google sees as relevant. Use it as the
+landing page for that theme (or copy its winning words into the ad page), so Ad Rank's landing page relevance starts strong (`05` 5.5).
+
+**Link Search Console to Google Ads** (Google Ads → Tools → Data manager / Linked accounts → Search Console). The
+**Paid & organic** report then shows, per query, where you show in ads, organic or both. Use it to find queries
+you rank for but don't advertise on, and the reverse.
+
+Search Console shows **impressions, not search volume**, and hides rare queries. Use it to choose and prioritise
+keywords; use Keyword Planner for volume and top-of-page bid ranges.
 
 ## Step 2: Tier it
 

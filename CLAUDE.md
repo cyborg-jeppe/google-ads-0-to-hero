@@ -10,7 +10,8 @@ disagree, the playbook wins.
 2. Read the account's **phase** (0–4) and its last 3 change-log entries.
 3. Load the playbook files the task needs (routing table below). Don't preload everything.
 4. Data comes from files the owner drops in `data/<account>/<YYYY-MM-DD>/` (see `data/README.md`), or from
-   whatever Google Ads connection this machine has. If the data you need isn't there, **ask for the specific export**.
+   whatever Google Ads / Search Console connection this machine has. For anything keyword- or page-related,
+   check Search Console data first. If the data you need isn't there, **ask for the specific export**.
    Never guess numbers.
 
 ## Routing
@@ -18,7 +19,7 @@ disagree, the playbook wins.
 | Task | Skill | Playbook files |
 |---|---|---|
 | New account / new client | `gads-onboard` | 00, 01 |
-| Keyword research (Colosseum tiers) | `gads-keywords` | 12, 00, 03 |
+| Keyword research (Colosseum tiers, Search Console first) | `gads-keywords` | 12, 00, 03 |
 | Full account audit | `gads-audit` | `checklists/account-audit.md`, 02, 03, 06, 09, 11 |
 | Build or restructure a campaign | `gads-build` | 02, 03, 04, `templates/build-sheet.md` |
 | Landing page audit / rewrite / Quality Score | `gads-landing-page` | 05 (incl. 5.5 Ad Rank alignment), `templates/landing-page-brief.md` |

@@ -34,6 +34,8 @@ estimated monthly money impact. Report the top 5 fixes first, the rest after.
 - [ ] No negative blocks a converting term (check negatives against converting search terms)
 - [ ] Terms with high clicks and 0 conversions flagged
 - [ ] Converting search terms not yet keywords → add as exact
+- [ ] Search Console linked to Google Ads; Paid & organic report checked: buying queries with organic position
+      5–30 that ads don't cover yet
 - [ ] Quality Score per keyword: count of keywords with QS ≤4; which component is Below average
 
 ## D. Ads + assets

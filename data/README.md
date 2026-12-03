@@ -15,6 +15,14 @@ In Google Ads, open any table → set the date range → **Download** icon → C
 | keywords.csv | Keywords | Keyword, Match type, Campaign, Ad group, Status, Clicks, Cost, Conversions, Quality Score, Exp. CTR, Ad relevance, Landing page exp. |
 | crm-leads.csv | From your CRM | Date, source/UTM, status (booked / showed / qualified / closed), value. Even a hand-typed count works |
 
+## Keyword set (for `/gads-keywords`)
+| File | Source | Notes |
+|---|---|---|
+| gsc-queries-16m.csv / gsc-queries-3m.csv | Search Console → Performance → Search results → Queries → Export | Last 16 months and last 3 months; right country filter if the site serves several |
+| gsc-pages.csv | Same report → Pages tab → Export | Which pages already rank |
+| keyword-planner.csv | Google Ads → Keyword Planner → Get search volume and forecasts → Download | Right location + language |
+| search-terms-90d.csv | Google Ads search terms, last 90 days | Existing accounts only |
+
 ## Audit set (for `/gads-audit`): the weekly set over the **last 90 days**, plus:
 | File | Table |
 |---|---|

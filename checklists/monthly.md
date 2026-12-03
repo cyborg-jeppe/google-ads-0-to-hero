@@ -3,6 +3,8 @@
 ```
 [ ] 90-day search-term n-gram pass: split terms into single words and 2-word pairs; sum spend + conversions per
     n-gram; any n-gram with real spend and 0 conversions → negative (phrase), after checking it never converted
+[ ] Search Console (last 3 months): new buying-intent queries at position 5–30 → keyword candidates; new
+    informational queries → negatives; pages gaining impressions → landing page candidates
 [ ] Prune negatives that block terms that now convert or matter
 [ ] Ads: replace the 2 weakest headlines (lowest-rated assets) with new tests; keep H1/H2 pins
 [ ] Re-read prices, hours, ratings, offers on the live site/profile; update ads + pages that drifted
