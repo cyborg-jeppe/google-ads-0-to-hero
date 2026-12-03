@@ -18,10 +18,14 @@ disagree, the playbook wins.
 | Task | Skill | Playbook files |
 |---|---|---|
 | New account / new client | `gads-onboard` | 00, 01 |
+| Keyword research (Colosseum tiers) | `gads-keywords` | 12, 00, 03 |
 | Full account audit | `gads-audit` | `checklists/account-audit.md`, 02, 03, 06, 09, 11 |
 | Build or restructure a campaign | `gads-build` | 02, 03, 04, `templates/build-sheet.md` |
-| Landing page audit / rewrite | `gads-landing-page` | 05, `templates/landing-page-brief.md` |
-| Weekly optimisation (Mondays) | `gads-weekly` | 07, 08, 09, `checklists/monday.md` |
+| Landing page audit / rewrite / Quality Score | `gads-landing-page` | 05 (incl. 5.5 Ad Rank alignment), `templates/landing-page-brief.md` |
+| Daily pruning (first 30 days) | — | `checklists/daily.md`, 12 |
+| Weekly optimisation (Mondays) | `gads-weekly` | 07, 08, 09, 13, `checklists/monday.md` |
+| KPIs / reporting / "how are we doing" | — | 13 |
+| Scaling / more leads / budget increase | — | 14, 07, 13 |
 | Monthly review | `gads-weekly` with "monthly" | `checklists/monthly.md`, 03, 04 |
 | Tracking setup / conversion problems | — | 06 |
 | "Performance dropped" | — | 09, then 07 |
@@ -58,10 +62,10 @@ Playbook = `playbook/NN-*.md`.
 ## Repo map
 ```
 CLAUDE.md                 ← you are here
-playbook/00–11            ← the operating standard
-checklists/               ← audit, launch, monday, monthly, landing-page QA
+playbook/00–14            ← the operating standard (12 Colosseum keywords · 13 KPIs · 14 scaling)
+checklists/               ← audit, launch, daily, monday, monthly, landing-page QA
 templates/                ← build sheet, landing page brief, account file
 accounts/<account>/       ← account.md (phase, economics, settings, change log) + audits/
 data/<account>/<date>/    ← CSV exports from Google Ads (gitignored)
-.claude/skills/           ← gads-onboard, gads-audit, gads-build, gads-landing-page, gads-weekly
+.claude/skills/           ← gads-onboard, gads-keywords, gads-audit, gads-build, gads-landing-page, gads-weekly
 ```

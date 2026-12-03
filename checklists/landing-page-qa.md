@@ -12,3 +12,6 @@
 - [ ] Ad-only duplicate pages: `noindex,follow`
 - [ ] Consent banner (EU/UK) doesn't block booking or the conversion tag
 - [ ] No navigation leaks (header menu, footer links to unrelated pages) on dedicated ad pages
+- [ ] Keyword in `<title>`, H1, first ~100 words, one subheading (playbook 05.5 alignment map filled)
+- [ ] Transparency: business name, contact/address, privacy policy link, clear offer + terms
+- [ ] `robots.txt` allows AdsBot-Google / AdsBot-Google-Mobile

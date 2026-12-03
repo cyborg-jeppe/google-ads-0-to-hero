@@ -29,19 +29,22 @@ Updates later: `cd ~/google-ads-0-to-hero && git pull`
 |---|---|---|
 | 1 | `/gads-onboard` | Claude interviews you for your numbers (deal value, close rate, show rate) and creates `accounts/<name>/account.md` with your max affordable CPC and cost per booked call |
 | 2 | `/gads-audit` | Existing account: drop the exports listed in `data/README.md`, and Claude audits every setting, keyword, ad, page and tracking point, ranked by money wasted. New account: it runs the readiness gate |
-| 3 | `/gads-build` | Full campaign build sheet: settings, ad groups, keywords, negatives, every headline with its character count, assets |
+| 3a | `/gads-keywords` | Colosseum keyword research: the few buying-intent terms that drive most results, tiered A/B/Never and checked against what you can afford per click |
+| 3b | `/gads-build` | Full campaign build sheet: settings, ad groups, keywords, negatives, every headline with its character count, assets |
 | 4 | `/gads-landing-page` | Audits your page against the standard and writes the new one, one page per ad group |
 | 5 | Build it in Google Ads | Follow the build sheet + `checklists/launch.md`. Make a test conversion |
-| 6 | `/gads-weekly` every Monday | Drop this week's exports; Claude runs the Monday checklist and gives one decision per campaign, logged |
+| 6 | `checklists/daily.md` for the first 30 days | 15 min a day: bids up if budget unspent, +negatives, +keywords |
+| 7 | `/gads-weekly` every Monday | Drop this week's exports; Claude runs the Monday checklist and gives one decision per campaign, logged |
 
 **First 30–60 days:** the account collects data (Phase 2). Make no changes between Mondays.
 
 ## What's inside
-- `playbook/`: the standard, in 12 short files (equations, readiness, settings, keywords, ads, landing pages,
-  tracking, bidding phases, rhythm, diagnostics, lessons, Google Ads fundamentals)
-- `checklists/`: account audit, launch, Monday, monthly, landing page QA
+- `playbook/`: the standard, in 15 short files (equations, readiness, settings, keywords, ads, landing pages incl.
+  Ad Rank alignment, tracking, bidding phases, rhythm, diagnostics, lessons, Google Ads fundamentals, Colosseum
+  keywords, KPIs and metrics, scaling)
+- `checklists/`: account audit, launch, daily, Monday, monthly, landing page QA
 - `templates/`: build sheet, landing page brief, account file
-- `.claude/skills/`: the five slash commands above
+- `.claude/skills/`: the six slash commands above
 
 ## Privacy
 `data/` is gitignored, so client exports never get pushed. Keep the repo **private** if `accounts/` holds client names or numbers.

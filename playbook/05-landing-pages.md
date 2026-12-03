@@ -47,3 +47,36 @@ phone number in the footer.
 - [ ] Prices, hours, address, ratings match the live sources today
 - [ ] noindex on ad-only duplicates; page loads < 2.5 s on mobile
 - [ ] Consent banner (EU/UK) doesn't block the booking or the conversion tag
+
+## 5.5 Build the page so Ad Rank favours it (Quality Score alignment)
+
+Ad Rank rewards relevance: the **same intent from keyword → ad → page** raises expected CTR, ad relevance and
+landing page experience, so you show higher for less money. Build the chain on purpose:
+
+**The alignment map (one row per ad group, filled before writing anything):**
+
+| Ad group | Tier A keywords | Ad H1 (pinned) | Ad H2 (pinned) | Page `<title>` | Page H1 | First paragraph must contain | CTA |
+|---|---|---|---|---|---|---|---|
+| e.g. Emergency plumber | "emergency plumber [city]" | Emergency Plumber [City] | At your door in 60 minutes | Emergency Plumber [City], 60-Minute Call-Out | Emergency plumber in [City], at your door in 60 minutes | emergency plumber, [city], 24/7, price | Call now / Book |
+
+**On the page:**
+1. **Keyword in the places that carry meaning:** `<title>`, H1, the first ~100 words, one subheading, the CTA area.
+   Natural language, no stuffing. Use the ad group's main term and 1–2 close variants.
+2. **The ad's promise is visible above the fold.** If Headline 2 says "at your door in 60 minutes", the page says
+   it right under the H1, in the same words.
+3. **One page per ad group.** A generic homepage serving five themes scores "Average" at best.
+4. **Server-readable text** (not only JavaScript-rendered): 200+ words. Swapping text per search with JavaScript
+   (`?kw=`) is fine for people, but Google may only see the static text. Make the static H1 match the ad group on its own.
+5. **Google's landing page experience factors** (from Google Ads help), each one checkable:
+   - *Relevant, useful, original content:* answers the search; specific facts, not filler.
+   - *Transparency and trust:* clear what you offer and the price/terms; business name, address/contact, privacy
+     policy link; real reviews/case studies; say what happens with form data.
+   - *Easy navigation on mobile:* tap targets, no pop-ups covering the CTA, short form.
+   - *Speed:* fast mobile load (LCP < 2.5 s; PageSpeed Insights). Remove unused scripts/apps.
+6. **Don't block Google's ad crawler:** `robots.txt` must allow `AdsBot-Google` (and `AdsBot-Google-Mobile`).
+   A blocked or broken landing page gets ads disapproved ("destination not working/crawlable").
+7. **Keep the page and the ad in sync:** when an offer, price or claim changes, change both the same day.
+
+**Measure it:** keyword report → `Landing page exp.` column. "Below average" on a spend-carrying keyword = fix the page
+for that ad group first (words, match, speed, trust), then wait 1–2 weeks for the score to update. Track QS per
+Tier A keyword in the account file before/after.
